@@ -1,8 +1,16 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TSTWTMC</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"><style>
+
+<title>TSTWTMC</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
 
 :root{
 --bg:#0b1020;
@@ -155,6 +163,11 @@ justify-content:center;
 }
 
 .btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+
 padding:14px 28px;
 border-radius:12px;
 text-decoration:none;
@@ -171,6 +184,16 @@ transition:.3s;
 
 .btn:hover{
 transform:translateY(-4px);
+}
+
+/* MOD IMAGES */
+
+.mod-img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
 }
 
 /* SECTIONS */
@@ -197,6 +220,10 @@ background:var(--card);
 padding:25px;
 border-radius:20px;
 transition:.3s;
+
+display:flex;
+flex-direction:column;
+gap:15px;
 }
 
 .card:hover{
@@ -217,41 +244,86 @@ border-top:1px solid rgba(255,255,255,.08);
 opacity:.7;
 }
 
-</style></head><body><nav><div class="logo">
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
 TSTWTMC
-</div><ul>
-<li><a href="#mods">Modpacks</a></li>
-<li><a href="#socials">Socials</a></li>
+</div>
+
+<ul>
+<li><a href="#mods">Mods</a></li>
 <li><a href="#videos">Videos</a></li>
-</ul></nav><section class="hero"><div class="avatar-wrap"><img
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="avatar-wrap">
+
+<img
 class="avatar"
 src="https://i.ibb.co/20w6KZCc/file-00000000fcac71f4a49602b37535031c.jpg">
 
-</div><h1>TSTWTMC</h1><p>
-Minecraft Creator • Modpacks • Resource Packs • Community
-</p><div class="buttons"><a
+</div>
+
+<h1>TSTWTMC</h1>
+
+<p>
+Minecraft Creator • Survival Texture Packs • Mods
+</p>
+
+<div class="buttons">
+
+<a
 class="btn"
 href="https://youtube.com/@tstwtmc"
 target="_blank">
+
+<img
+src="https://i.ibb.co/ZpfynGZ8/360-F-304060171-OUUSK-Tl-OLRgn-D-1-EFO8e-SZq-OHab6-q.jpg"
+width="24">
+
 YouTube
+
 </a>
 
 <a
 class="btn"
 href="https://tiktok.com/@tstwtmc"
 target="_blank">
+
+<img
+src="https://i.ibb.co/WNGQpd3k/social-media-icon-illustration-tiktok-tiktok-icon-vector-illustration-561158-2136.jpg"
+width="24">
+
 TikTok
+
 </a>
 
 <a
 class="btn"
 href="#">
+
+<img
+src="https://i.ibb.co/nNDgWPCg/social-media-day-png-highquality-transparent-icons-popular-apps-1093584-372.jpg"
+width="24">
+
 Discord
+
 </a>
-  
-</div></section>
+
+</div>
+
 </section>
-  <!-- FLOATING MINECRAFT BLOCKS -->
+
+<!-- FLOATING MINECRAFT BLOCKS -->
 
 <div class="blocks-bg">
 
@@ -262,49 +334,81 @@ Discord
 <div class="block grass2">🟩</div>
 
 </div>
-
 <!-- MODPACKS -->
 
 <section id="mods">
 
-<h2 class="title">Featured Modpacks</h2>
+<h2 class="title">Survival Texture And Mods</h2>
 
 <div class="grid">
 
 <div class="card">
-<h3>Survival Expansion</h3>
-<p>
-Explore new structures, dungeons and bosses.
-</p>
-<a class="btn" href="#">
-Download
-</a>
+<img src="https://i.ibb.co/1f9NWtjR/SAVE-20260619-214433.jpg" class="mod-img">
+<h3>Better Clouds</h3>
+<a class="btn" href="https://www.mediafire.com/file/lybpadzw3fqsm3r/Better_Clouds_v2.mcpack/file" target="_blank">Download</a>
 </div>
 
 <div class="card">
-<h3>Fantasy RPG</h3>
-<p>
-Magic, skills and powerful adventures.
-</p>
-<a class="btn" href="#">
-Download
-</a>
+<img src="https://i.ibb.co/CssL8r2n/SAVE-20260619-214243.jpg" class="mod-img">
+<h3>White Outline</h3>
+<a class="btn" href="https://www.mediafire.com/file/29if365l258sg3v/White_Outline_Selection%252B_v1.0.3.mcpack/file" target="_blank">Download</a>
 </div>
 
 <div class="card">
-<h3>Performance Pack</h3>
-<p>
-Higher FPS and optimized gameplay.
-</p>
-<a class="btn" href="#">
-Download
-</a>
+<img src="https://i.ibb.co/cXFN70ZD/SAVE-20260619-214230.jpg" class="mod-img">
+<h3>Vanilla Optimization</h3>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/6cc4mb2c/SAVE-20260619-214213.jpg" class="mod-img">
+<h3>Sky Graphics</h3>
+<a class="btn" href="https://www.mediafire.com/file/pn9xx6uqogtzu71/skye_graphics_v41.mcpack/file" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/ycGVrPhF/SAVE-20260619-214141.jpg" class="mod-img">
+<h3>Helmets Into Crowns</h3>
+<a class="btn" href="https://www.mediafire.com/file/b420dqunbo0kc6p/Helmets_Into_Crowns_%2528By_LegendWar%2529.mcpack/file" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/whnCDk3Q/SAVE-20260619-214129.jpg" class="mod-img">
+<h3>Free Look+</h3>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/qFcRhjxd/SAVE-20260619-213945.jpg" class="mod-img">
+<h3>Asthetic Sounds</h3>
+<a class="btn" href="https://www.mediafire.com/file/m5mjmmvs6qi8rme/Asthetic_Sound_v1.4.mcpack/file" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/Xrc8qH7X/SAVE-20260619-213930.jpg" class="mod-img">
+<h3>Just Zoom</h3>
+<a class="btn" href="https://www.mediafire.com/file/xd0qqie1nj0nvco/%2528E%2529_Just_Zoom_v1.2.1.mcaddon/file" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/PZvvwMcX/SAVE-20260619-213920.jpg" class="mod-img">
+<h3>Better Days</h3>
+<a class="btn" href="https://www.mediafire.com/file/vqgc6mn59y000bd/%2528E%2529_Better_Days_Played_v1.2.4.mcpack/file" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/Mxf94C76/SAVE-20260619-213906.jpg" class="mod-img">
+<h3>3D Player A&S</h3>
+<a class="btn" href="https://www.mediafire.com/file/21xcryakoc85qfz/3dskinlayer_as_v1.1.mcpack/file" target="_blank">Download</a>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/VYZpwG1L/SAVE-20260619-213819.jpg" class="mod-img">
+<h3>Action And Stuff</h3>
+<a class="btn" href="https://www.mediafire.com/file/i8jzewdl2kv2yy4/Actions-and-Stuff-1.10-v2.mcpack/file" target="_blank">Download</a>
 </div>
 
 </div>
 
 </section>
-
 <!-- VIDEOS -->
 
 <section id="videos">
@@ -316,10 +420,13 @@ Latest Videos
 <div class="grid">
 
 <div class="card">
+
+<img src="https://i.ibb.co/ZpfynGZ8/360-F-304060171-OUUSK-Tl-OLRgn-D-1-EFO8e-SZq-OHab6-q.jpg" class="mod-img">
+
 <h3>YouTube Channel</h3>
 
 <p>
-Watch Minecraft content and shorts.
+Watch Minecraft content, tutorials and shorts.
 </p>
 
 <a
@@ -334,6 +441,8 @@ Open Channel
 </div>
 
 <div class="card">
+
+<img src="https://i.ibb.co/WNGQpd3k/social-media-icon-illustration-tiktok-tiktok-icon-vector-illustration-561158-2136.jpg" class="mod-img">
 
 <h3>TikTok</h3>
 
@@ -356,77 +465,9 @@ Open TikTok
 
 </section>
 
-<!-- SOCIALS -->
-
-<section id="socials">
-
-<h2 class="title">
-Community
-</h2>
-
-<div class="grid">
-
-<div class="card">
-
-<h3>Discord</h3>
-
-<p>
-Join the TSTWTMC community.
-</p>
-
-<a
-class="btn"
-href="#">
-
-Join
-
-</a>
-
-</div>
-
-<div class="card">
-
-<h3>YouTube</h3>
-
-<p>
-Subscribe for Minecraft content.
-</p>
-
-<a
-class="btn"
-href="https://youtube.com/@tstwtmc"
-target="_blank">
-
-Subscribe
-
-</a>
-
-</div>
-
-<div class="card">
-
-<h3>TikTok</h3>
-
-<p>
-Follow for daily Minecraft clips.
-</p>
-
-<a
-class="btn"
-href="https://tiktok.com/@tstwtmc"
-target="_blank">
-
-Follow
-
-</a>
-
-</div>
-
-</div>
-
-</section>
 <style>
-  /* MINECRAFT FLOATING BLOCKS */
+
+/* MINECRAFT FLOATING BLOCKS */
 
 .blocks-bg{
 position:fixed;
@@ -474,19 +515,16 @@ animation-duration:22s;
 @keyframes floatBlock{
 
 0%{
-transform:
-translateY(110vh)
-rotate(0deg);
+transform:translateY(110vh) rotate(0deg);
 }
 
 100%{
-transform:
-translateY(-120vh)
-rotate(360deg);
+transform:translateY(-120vh) rotate(360deg);
 }
 
 }
-  /* STAR SKY */
+
+/* STAR SKY */
 
 body::before{
 content:"";
@@ -558,7 +596,7 @@ text-shadow:
 0 0 35px rgba(180,108,255,.4);
 }
 
-/* DOWNLOAD COUNTER */
+/* STATS */
 
 .stats{
 display:grid;
@@ -583,8 +621,10 @@ color:#66b3ff;
 .stat p{
 opacity:.8;
 }
-  </style>
-  <!-- STATS -->
+
+</style>
+
+<!-- STATS -->
 
 <section>
 
@@ -595,29 +635,30 @@ TSTWTMC Stats
 <div class="stats">
 
 <div class="stat">
-<h2>100+</h2>
-<p>Future Videos</p>
-</div>
-
-<div class="stat">
-<h2>10+</h2>
-<p>Modpacks</p>
+<h2>11</h2>
+<p>Texture Packs</p>
 </div>
 
 <div class="stat">
 <h2>24/7</h2>
-<p>Community</p>
+<p>Updates</p>
+</div>
+
+<div class="stat">
+<h2>MCPE</h2>
+<p>Optimized</p>
 </div>
 
 </div>
 
 </section>
+
 <footer>
 
 <h3>TSTWTMC</h3>
 
 <p>
-Minecraft Creator • Modpacks • Community
+Minecraft Creator • Survival Texture Packs • Mods
 </p>
 
 <br>
@@ -626,17 +667,21 @@ Minecraft Creator • Modpacks • Community
 href="https://youtube.com/@tstwtmc"
 target="_blank">
 
-🎥 YouTube
+<img
+src="https://i.ibb.co/ZpfynGZ8/360-F-304060171-OUUSK-Tl-OLRgn-D-1-EFO8e-SZq-OHab6-q.jpg"
+width="30">
 
 </a>
 
-&nbsp; | &nbsp;
+&nbsp;&nbsp;&nbsp;
 
 <a
 href="https://tiktok.com/@tstwtmc"
 target="_blank">
 
-🎵 TikTok
+<img
+src="https://i.ibb.co/WNGQpd3k/social-media-icon-illustration-tiktok-tiktok-icon-vector-illustration-561158-2136.jpg"
+width="30">
 
 </a>
 
